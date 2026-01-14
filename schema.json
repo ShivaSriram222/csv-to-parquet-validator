@@ -1,0 +1,55 @@
+
+{
+    "table_name": "ecommerce_transactions",
+    "schema_version": "1.0",
+    "columns": [
+      {
+        "name": "InvoiceNo",
+        "type": "string",
+        "nullable": false
+      },
+      {
+        "name": "StockCode",
+        "type": "string",
+        "nullable": false
+      },
+      {
+        "name": "Description",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "Quantity",
+        "type": "int",
+        "nullable": false,
+        "constraints": {
+          "not_equal": 0
+        }
+      },
+      {
+        "name": "InvoiceDate",
+        "type": "datetime",
+        "nullable": false,
+        "format": "%m/%d/%Y %H:%M"
+      },
+      {
+        "name": "UnitPrice",
+        "type": "float",
+        "nullable": false,
+        "constraints": {
+          "min": 0
+        }
+      },
+      {
+        "name": "CustomerID",
+        "type": "int",
+        "nullable": true
+      },
+      {
+        "name": "Country",
+        "type": "string",
+        "nullable": false
+      }
+    ]
+  }
+  

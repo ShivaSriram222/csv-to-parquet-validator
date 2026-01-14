@@ -1,0 +1,18 @@
+{
+    "file": "raw_data.csv",
+    "total_rows": 541909,
+    "valid_rows": 541907,
+    "invalid_rows": 2,
+    "errors_by_column": {
+        "InvoiceNo": 0,
+        "StockCode": 0,
+        "Description": 0,
+        "Quantity": 0,
+        "InvoiceDate": 0,
+        "UnitPrice": 2,
+        "CustomerID": 0,
+        "Country": 0
+    },
+    "timestamp": "2026-01-13T19:08:32.762567",
+    "schema_version": "1.0"
+}
